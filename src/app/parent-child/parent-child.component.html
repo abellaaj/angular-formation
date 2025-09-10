@@ -1,0 +1,12 @@
+<div>
+    <h1>Composant Parent</h1>
+    <p>Message envoyé à l'enfant : {{ parentMessage }}</p>
+
+    <app-child
+            [childInput]="parentMessage"
+            (childOutput)="receiveMessage($event)">
+    </app-child>
+
+    <p>Réponse de l'enfant : {{ childResponse }}</p>
+</div>
+
